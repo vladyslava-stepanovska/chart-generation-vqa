@@ -83,7 +83,3 @@ On a small demo set of 10 descriptions, all 10 generated scripts executed succes
 
 ## Authors
 Developed in a team of two.
-
-**My contributions:**
-- Fine-tuned and evaluated the Visual Question Answering model (Stage 2)
-- Contributed to the end-to-end pipeline integration (Stage 3)
